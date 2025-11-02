@@ -34,6 +34,12 @@
     "scientificName": "Ailuropoda melanoleuca",
     "habitat": "Bamboo forests in mountainous regions of China",
     "description": "A bear species known for its distinctive black-and-white coloring and diet primarily consisting of bamboo."
+  },
+  {
+    "commonName": "Great White Shark",
+    "scientificName": "Carcharodon carcharias",
+    "habitat": "Coastal and offshore waters worldwide",
+    "description": "A large predatory fish known for its size, power, and role as an apex predator in marine ecosystems."
   }
   
 ]
